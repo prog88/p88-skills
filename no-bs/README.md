@@ -8,10 +8,10 @@ By default, it only runs when you type `/no-bs`, and its rules then apply to the
 
 ### With npx (recommended)
 
-Requires a recent version of Node.js. For all your projects:
+Requires Node.js 22.20 or later. For all your projects:
 
 ```bash
-npx skills add prog88/p88-skills --skill no-bs -a claude-code -g
+npx skills@1.12.2 add prog88/p88-skills --skill no-bs -a claude-code -g
 ```
 
 For a single project, run the same command from its root without `-g`.
@@ -19,10 +19,10 @@ For a single project, run the same command from its root without `-g`.
 To update:
 
 ```bash
-npx skills update no-bs
+npx skills@1.12.2 update no-bs
 ```
 
-[`skills`](https://github.com/vercel-labs/skills) is a third-party tool that sends anonymous usage data. Set `DISABLE_TELEMETRY=1` to turn that off.
+[`skills`](https://github.com/vercel-labs/skills) is a third-party tool, pinned here to a fixed version so a new release never runs unreviewed. It sends anonymous usage data. Set `DISABLE_TELEMETRY=1` to turn that off.
 
 ### By hand
 
@@ -108,7 +108,7 @@ Sample output (fictional):
 > | 2 | 🔵 Low | Accents are garbled in Excel | Likely |
 >
 > **1. Incomplete export**
-> - **Impact:** the user gets a truncated file, with no warning.
+> - **Impact:** the user gets a truncated file and can't tell that rows are missing.
 > - **Fix:** go through every page of results.
 > - **Where:** `src/export.ts:42`
 >
