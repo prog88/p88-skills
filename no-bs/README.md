@@ -6,14 +6,35 @@ By default, it only runs when you type `/no-bs`, and its rules then apply to the
 
 ## Installation
 
+### With npx (recommended)
+
+Requires a recent version of Node.js. For all your projects:
+
+```bash
+npx skills add prog88/p88-skills --skill no-bs -a claude-code -g
+```
+
+For a single project, run the same command from its root without `-g`.
+
+To update:
+
+```bash
+npx skills update no-bs
+```
+
+[`skills`](https://github.com/vercel-labs/skills) is a third-party tool that sends anonymous usage data. Set `DISABLE_TELEMETRY=1` to turn that off.
+
+### By hand
+
 For a single project, from its root:
 
 ```bash
+git clone https://github.com/prog88/p88-skills.git /tmp/p88-skills
 mkdir -p .claude/skills
-cp -R /path/to/no-bs .claude/skills/
+cp -R /tmp/p88-skills/no-bs .claude/skills/
 ```
 
-For all your projects, copy the `no-bs` folder into the `skills` folder of your personal Claude Code configuration.
+For all your projects, copy the `no-bs` folder into the `skills` folder of your personal Claude Code configuration instead.
 
 If `/no-bs` doesn't show up, restart Claude Code.
 
